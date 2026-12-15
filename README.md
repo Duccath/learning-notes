@@ -1,4 +1,4 @@
-# 🚀 Full-Stack Web App — Learning Notes
+# Full-Stack Web App — Learning Notes
 
 My notes from learning to build a web app **from scratch** in 8 weeks.
 
@@ -6,7 +6,7 @@ My notes from learning to build a web app **from scratch** in 8 weeks.
 
 | | |
 |---|---|
-| **Start date** | YYYY-MM-DD |
+| **Start date** | 2026-12-15|
 | **Rhythm** | 3 h/day · 5 days/week · 8 weeks (≈ 120 h) |
 | **Practice project** | 🔗 [link to project repo](#) — a small task manager with Keycloak login |
 | **Status** | 🟡 In progress |
